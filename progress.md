@@ -117,7 +117,7 @@ _Break: 4 days - wasn't well from last 4 days, will resumed from tomorrow [30-08
 
 ---
 
-### Day 08 - 02-08-2026
+### Day 08 - 02-09-2026
 
 **Focus:** DSA (C++) - Codeforces assignments [ntroduction to C++](https://codeforces.com/group/4vcXCPx8NY/contest/664504) (100xSchool Bootcamp)
 
@@ -129,7 +129,7 @@ _Break: 4 days - wasn't well from last 4 days, will resumed from tomorrow [30-08
 
 ---
 
-### Day 09 - 03-08-2026
+### Day 09 - 03-09-2026
 
 **Focus:** DSA (C++) - conditional statements
 
@@ -228,6 +228,18 @@ then 'B' is max & 'A' is min.
 **Takeaway:** Learnt what version control sytem/Git is and why it's needed. Covered core commands - `git init` (start a repo), `git add`/`git commit` (stage/save changes), `git log` (view history), `git branch` (manage branches), `git revert` (undo via a new commit, safe for pushed history), `git reset` vs `git reset --hard` (reset unstages/keeps changes, `--hard` discards them). Also basic Linux commands: `ls`, `ls -a` (list files, including hidden), `cat` (view file contents)
 
 **Link/commit:** [Day 16 - Loops K–N](dsa/day16/day16.md)
+
+---
+
+### Day 17 - 11-09-2026
+
+**Focus:** DSA (C++) - Loops Assignment (J. x^n) + Webinar: AI vs Engineer (Hitesh Choudhary)
+
+**What I did:** Solved J. x^n (power) on Codeforces (100xdevs group). Attended a webinar on AI vs Engineer - insights on how interview patterns are changing at companies, and how to be a strong engineer early in your career in the current landscape
+
+**Takeaway:** Initially used `int` for the result, but x^n can exceed int's range even though x and n themselves are small (x: -10 to 10, n: 0 to 20) - switched to `long long`. Key lesson: choose a variable's data type based on the largest value it can _hold_, not just the size of the input
+
+**Link/commit:** [Day 17 - x^n (Power)](dsa/codeforces-100xdevs-assignments/02-loops/J-x-power-n.cpp)
 
 ---
 
