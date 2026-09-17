@@ -243,6 +243,17 @@ then 'B' is max & 'A' is min.
 
 ---
 
+### Day 18 - 12-09-2026
+
+**Focus:** Revision - DSA (tracking sheet) + Git commands (ChaiCode Lecture 1)
+
+**What I did:** Revised previously solved problems from my DSA tracking sheet. Practiced Git commands covered in Lecture 1 (Intro to Git) - init, add, commit, log, branch, revert, reset vs reset --hard.
+
+**Takeaway:** Revision days matter as much as new-content days - reinforces recall and command muscle memory rather than just accumulating new material.
+**Link/commit:** Don't get a folder - logged in here only
+
+---
+
 <!--
 Copy the block below for each new day:
 
