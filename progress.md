@@ -254,6 +254,24 @@ then 'B' is max & 'A' is min.
 
 ---
 
+### Break & Resumption (13-09-2026 to 16-12-2026)
+
+_Took a break of approximately three months from the challenge. Resuming from Day 19 on 17-12-2026 alongside my 90-Day Execution Plan._
+
+**Moving forward, the focus will be on:**
+
+- Project-based learning rather than just completing courses.
+- Independent problem-solving and logical thinking.
+- Active recall and spaced revision of DSA problems.
+- Building practical, real-world full-stack projects.
+- Consistency, accountability, and long-term skill retention.
+
+The goal remains the same, but the approach is now more execution-oriented.
+
+**Not restarting — continuing from where I left off.**
+
+---
+
 <!--
 Copy the block below for each new day:
 
