@@ -272,6 +272,18 @@ The goal remains the same, but the approach is now more execution-oriented.
 
 ---
 
+### Day 19 - 17-12-2026
+
+**Focus:** Revision - DSA (C++) fundamentals + Git (ChaiCode)
+
+**What I did:** Resumed the challenge after a three-month break. Revised basic C++ concepts, including variables, operators, and conditional statements. For Web Dev, revisited Git fundamentals covered in Lecture 1 (Intro to Git) of the ChaiCode Web Dev Cohort 2026.
+
+**Takeaway:** Revisiting previously learned concepts after a long break helps rebuild foundational knowledge and confidence before moving on to new topics. The priority is to regain momentum and maintain consistency rather than rush through new material.
+
+**Link/commit:** Revision day - logged here only.
+
+---
+
 <!--
 Copy the block below for each new day:
 
