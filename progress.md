@@ -284,6 +284,18 @@ The goal remains the same, but the approach is now more execution-oriented.
 
 ---
 
+### Day 20 - 18-12-2026
+
+**Focus:** DSA (C++) - Revision of loops and digit problems
+
+**What I did:** Revised previously learned concepts related to loops and digit-based problems in C++. Revisited the fundamental logic behind loop conditions, iteration, and digit manipulation.
+
+**Takeaway:** Understanding the starting point, stopping condition, and what changes in each iteration is fundamental to solving loop-based problems. Remembering how `n % 10` extracts the last digit and `n / 10` removes it helps build intuition for digit-based problems rather than memorizing individual solutions.
+
+**Link/commit:** Revision day - logged here only.
+
+---
+
 <!--
 Copy the block below for each new day:
 
