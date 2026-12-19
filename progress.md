@@ -296,6 +296,18 @@ The goal remains the same, but the approach is now more execution-oriented.
 
 ---
 
+### Day 21 - 19-12-2026
+
+**Focus:** DSA (C++) - Independent problem-solving and active recall
+
+**What I did:** Revisited previously solved problems from my DSA tracking sheet and attempted to solve them independently without referring to previous solutions. Focused on recalling the underlying logic and applying previously learned concepts.
+
+**Takeaway:** Understanding a solution and being able to derive it independently are two different things. Re-solving previously attempted problems through active recall helps strengthen logical thinking, develop problem-solving intuition, and improve long-term retention rather than simply memorizing solutions.
+
+**Link/commit:** Revision day - logged here only.
+
+---
+
 <!--
 Copy the block below for each new day:
 
